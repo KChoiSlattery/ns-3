@@ -1,0 +1,7 @@
+{
+    "command-runner.commands": {
+        "Build Docker Image": "docker build -t ns-3 ${workspaceFolder}",
+        "Open Interactive Docker Shell": "docker run -v .:/ns-3 -it --rm --entrypoint /bin/ash ns-3",
+        "Open Interactive Docker Shell (root)": "docker run -v .:/ns-3 -it --rm --entrypoint /bin/ash -u root ns-3",
+    }
+}
